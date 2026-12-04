@@ -152,6 +152,9 @@ plt.tight_layout()
 plt.savefig("charts/payment_terms.png")
 plt.show()
 
+# Finding: Invoices with "Net 60" payment terms have the highest average days to pay,
+# while "Net 15" has the lowest average days to pay.
+
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 # Is there a seasonal pattern in company spending? Which months have the highest expenses?
 
@@ -179,6 +182,9 @@ plt.tight_layout()
 
 plt.savefig("charts/monthly_spending.png")
 plt.show()
+
+# Finding: Seasonal patterns heavily affect company spending, 
+# December and January have the highest amounts spent.
 
 # ── 8. SAVE CLEAN DATA ────────────────────────────────────────
 
