@@ -8,7 +8,6 @@ Business Questions:
   2. How does the average number of days to pay invoices compare across different payment terms?
   3. Is there a seasonal pattern in company spending? Which months have the highest expenses?
 
-
 AI Disclosure: ChatGPT was used to assist in reviewing code and generating the pyplots.
 """
 
