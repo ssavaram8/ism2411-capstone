@@ -155,7 +155,7 @@ plt.show()
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 # Is there a seasonal pattern in company spending? Which months have the highest expenses?
 
-monthly_spending = df.groupby("month")["amount"].sum().sort_values(ascending=False)
+monthly_spending = df.groupby("month")["amount"].sum().sort_values(ascending = False)
 
 print("\nTotal Spending by Month:")
 print(monthly_spending)
@@ -163,7 +163,7 @@ print(monthly_spending)
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 # Is there a seasonal pattern in company spending? Which months have the highest expenses?
 
-monthly_spending = df.groupby("month")["amount"].sum().sort_values(ascending=False)
+monthly_spending = df.groupby("month")["amount"].sum().sort_values(ascending = False)
 
 print("\nTotal Spending by Month:")
 print(monthly_spending)
@@ -181,5 +181,6 @@ plt.savefig("charts/monthly_spending.png")
 plt.show()
 
 # ── 8. SAVE CLEAN DATA ────────────────────────────────────────
+
 df.to_csv("data/clean_data.csv", index = False)
 print("\nCapstone complete. Clean data saved to data/clean_data.csv")

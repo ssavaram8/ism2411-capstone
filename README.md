@@ -13,7 +13,8 @@ Instructor: Markum Reed
 ## How to Run it:
 
 1. Install the required packages: python3 -m pip install pandas matplotlib
-2. Open project folder through terminal (python3 capstone_samhitasavaram.py)
+2. Open project folder through terminal
+3. Run python3 capstone_samhitasavaram.py
 
 ## Capstone Overview:
 
