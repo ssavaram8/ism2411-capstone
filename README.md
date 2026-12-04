@@ -1,2 +1,4 @@
-# ism2411-capstone
-ISM2411 | Capstone Project: Accounts Payable Ledger (Accounting Dataset)
+ISM2411 Capstone Project: Accounts Payable Ledger
+
+Name: Samhita Savaram (U64493233)
+
