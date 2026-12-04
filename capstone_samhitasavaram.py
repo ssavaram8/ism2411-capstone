@@ -165,7 +165,7 @@ print(monthly_spending)
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 # Is there a seasonal pattern in company spending? Which months have the highest expenses?
 
-monthly_spending = df.groupby("month")["amount"].sum().sort_values(ascending = False)
+monthly_spending = df.groupby("month")["amount"].sum()
 
 print("\nTotal Spending by Month:")
 print(monthly_spending)
