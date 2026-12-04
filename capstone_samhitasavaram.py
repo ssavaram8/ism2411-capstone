@@ -1,12 +1,13 @@
 """
 ISM2411 Capstone — Accounts Payable Ledger Analysis
 Author: Samhita Savaram
-Date: 12/02/2026
+Date: 12/04/2026
 
 Business Questions:
   1. Which deparments have the highest amount of spending?
-  2. [Your question 2]
-  3. [Your question 3]
+  2. How does the average number of days to pay invoices compare across different payment terms?
+  3. Is there a seasonal pattern in company spending? Which months have the highest expenses?
+
 
 AI Disclosure: ChatGPT was used to assist in reviewing code and generating the pyplots.
 """
