@@ -178,3 +178,7 @@ plt.tight_layout()
 
 plt.savefig("charts/monthly_spending.png")
 plt.show()
+
+# ── 8. SAVE CLEAN DATA ────────────────────────────────────────
+df.to_csv("data/clean_data.csv", index = False)
+print("\nCapstone complete. Clean data saved to data/clean_data.csv")
